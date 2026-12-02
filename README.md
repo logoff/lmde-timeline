@@ -28,6 +28,12 @@ scripts/scan-dates.py gazetteer                          # lista menciones con f
 
 Los RAR5 necesitan `unrar` (`sudo apt install unrar`).
 
+### Publicaciones nuevas en el Codex
+
+La Action `Vigilar el Codex` (`.github/workflows/codex-watch.yml`) se ejecuta cada día. Compara las fichas del
+Codex con `data/codex-posts.txt` y, si hay nuevas, abre una issue con la etiqueta `codex` que incluye título,
+categoría, enlace y el comando para descargarlas. También puede lanzarse a mano desde la pestaña Actions.
+
 ## Desarrollo
 
 Con [just](https://github.com/casey/just):
