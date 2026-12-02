@@ -1,0 +1,9 @@
+.git/
+.github/
+.astro/
+node_modules/
+dist/
+sources/
+.gitignore
+Dockerfile
+README.md

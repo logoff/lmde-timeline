@@ -1,0 +1,223 @@
+---
+import '../styles/global.css';
+import { loadTimeline, ERAS } from '../lib/timeline.mjs';
+import { UMAMI } from '../site.config.mjs';
+
+const { events, sources, books } = loadTimeline();
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+
+const fmtYear = (y) => (y < 0 ? `−${-y}` : `${y}`);
+const fmtRange = (v) => (Array.isArray(v) ? `${fmtYear(v[0])} a ${fmtYear(v[1])}` : fmtYear(v));
+function dateLabel(e) {
+  if (!e.date) return { main: 'Sin fecha', sub: '' };
+  const { cv, av, approx } = e.date;
+  const main = (approx ? '≈ ' : '') + fmtRange(cv) + ' C.V.';
+  const sub = av === undefined ? '' : `${fmtRange(av)} a.V.`;
+  return { main, sub };
+}
+const pageLabel = (p) => (Array.isArray(p) ? `pp. ${p[0]}–${p[1]}` : `p. ${p}`);
+// Enlaza a la ficha del libro en el Codex (descripción y descarga); la página va en el texto del enlace.
+const sourceLink = (passage) => books.get(passage.book).codex;
+const eraId = (era) => 'era-' + era.normalize('NFKD').replace(/[^\w]+/g, '-').replace(/-+$/, '').toLowerCase();
+const byEra = ERAS.map((era) => ({ era, id: eraId(era), items: events.filter((e) => e.era === era) })).filter((g) => g.items.length);
+const usedBooks = sources.filter((s) => events.some((e) => e.sources.some((p) => p.book === s.id)));
+const dated = events.filter((e) => e.date).length;
+---
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cronología de La Marca del Este</title>
+    <meta name="description" content="Cronología oficial del mundo de Aventuras en la Marca del Este, extraída de sus libros con fuente y página." />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href={`${base}/favicon.svg`} type="image/svg+xml" />
+    {UMAMI.websiteId && (
+      <script is:inline defer src={`${UMAMI.host}/script.js`} data-website-id={UMAMI.websiteId} data-domains={UMAMI.domains}></script>
+    )}
+    <script is:inline>
+      // Aplica el tema guardado antes de pintar, para evitar parpadeos.
+      const t = localStorage.getItem('theme');
+      if (t) document.documentElement.dataset.theme = t;
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#cronologia">Saltar a la cronología</a>
+    <header class="masthead">
+      <div class="masthead-inner">
+        <p class="kicker">Aventuras en la Marca del Este</p>
+        <h1>Cronología de Valion</h1>
+        <p class="lede">
+          {events.length} acontecimientos ({dated} con año) extraídos de {usedBooks.length} libros de la Marca, cada uno con su fuente y página.
+          Los años se dan en el <abbr title="Calendario de Valion: comienza con la fundación de Esmeril">C.V.</abbr>; la cronología de Xorandor usa también el{' '}
+          <abbr title="Año de la Venganza: 1 a.V. = −70 C.V.">a.V.</abbr>
+        </p>
+        <button class="theme-toggle" type="button" aria-label="Tema: el del sistema (pulsa para cambiar)" title="Tema: el del sistema (pulsa para cambiar)">◐</button>
+      </div>
+    </header>
+
+    <div class="toolbar" role="search">
+      <div class="toolbar-inner">
+        <label class="search">
+          <span class="visually-hidden">Buscar en la cronología</span>
+          <input id="q" type="search" placeholder="Buscar: Robleda, Xorandar, enanos…" autocomplete="off" />
+          <kbd>/</kbd>
+        </label>
+        <fieldset class="books">
+          <legend class="visually-hidden">Filtrar por libro</legend>
+          {usedBooks.map((b) => (
+            <label class="chip"><input type="checkbox" name="book" value={b.id} checked /> {b.short}</label>
+          ))}
+        </fieldset>
+        <output id="count" aria-live="polite"></output>
+      </div>
+    </div>
+
+    <div class="layout">
+      <nav class="eras" aria-label="Eras">
+        <ol>
+          {byEra.map((g) => (
+            <li><a href={`#${g.id}`} data-era-link={g.id}>{g.era}<span class="n" data-era-count={g.id}>{g.items.length}</span></a></li>
+          ))}
+        </ol>
+      </nav>
+
+      <main id="cronologia">
+        {byEra.map((g) => (
+          <section class="era" id={g.id} data-era>
+            <h2 class="era-title">{g.era}</h2>
+            <ol class="events">
+              {g.items.map((e) => {
+                const d = dateLabel(e);
+                const [first, ...rest] = e.sources;
+                return (
+                  <li class="event" id={e.id} data-books={[...new Set(e.sources.map((s) => s.book))].join(' ')}>
+                    <div class="when">
+                      <span class:list={['year', { undated: !e.date }]}>{d.main}</span>
+                      {d.sub && <span class="alt">{d.sub}</span>}
+                    </div>
+                    <article class="card">
+                      <h3>
+                        <a class="anchor" href={`#${e.id}`} aria-label="Enlace a este acontecimiento">#</a>
+                        {e.titles[0]}
+                      </h3>
+                      {e.titles.length > 1 && (
+                        <ul class="also">{e.titles.slice(1).map((t) => <li>{t}</li>)}</ul>
+                      )}
+                      <blockquote class="passage">
+                        <p>{first.text}</p>
+                        <footer><a href={sourceLink(first)} target="_blank" rel="noopener" title={books.get(first.book).title}>{books.get(first.book).short}, {pageLabel(first.page)}</a></footer>
+                      </blockquote>
+                      {rest.length > 0 && (
+                        <details class="more">
+                          <summary>{rest.length === 1 ? 'Otra fuente' : `${rest.length} fuentes más`}</summary>
+                          {rest.map((p) => (
+                            <blockquote class="passage">
+                              <p>{p.text}</p>
+                              <footer><a href={sourceLink(p)} target="_blank" rel="noopener" title={books.get(p.book).title}>{books.get(p.book).short}, {pageLabel(p.page)}</a></footer>
+                            </blockquote>
+                          ))}
+                        </details>
+                      )}
+                      {e.note && <p class="note"><strong>Nota:</strong> {e.note}</p>}
+                    </article>
+                  </li>
+                );
+              })}
+            </ol>
+          </section>
+        ))}
+        <p id="empty" class="empty" hidden>Ningún acontecimiento coincide con la búsqueda.</p>
+      </main>
+    </div>
+
+    <footer class="colophon">
+      <p>
+        Textos © sus autores, extraídos de los libros publicados en abierto en el{' '}
+        <a href="https://codexdelamarca.com/">Codex de la Marca</a>. Fuentes:{' '}
+        {usedBooks.map((b, i) => (<>{i > 0 && ', '}<a href={b.codex}>{b.title}</a></>))}.
+      </p>
+      <p><a href="https://github.com/logoff/lmde-timeline">Código y datos en GitHub</a>. ¿Falta algo o hay un error? <a href="https://github.com/logoff/lmde-timeline/issues">Abre una incidencia</a>.</p>
+    </footer>
+
+    <script>
+      const norm = (s: string) => s.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase();
+      const q = document.getElementById('q') as HTMLInputElement;
+      const count = document.getElementById('count')!;
+      const empty = document.getElementById('empty')!;
+      const events = [...document.querySelectorAll<HTMLElement>('.event')];
+      const haystack = new Map(events.map((el) => [el, norm(el.textContent ?? '')]));
+      const boxes = [...document.querySelectorAll<HTMLInputElement>('input[name=book]')];
+
+      function apply() {
+        const terms = norm(q.value).split(/\s+/).filter(Boolean);
+        const on = new Set(boxes.filter((b) => b.checked).map((b) => b.value));
+        let shown = 0;
+        for (const el of events) {
+          const okBook = el.dataset.books!.split(' ').some((b) => on.has(b));
+          const text = haystack.get(el)!;
+          const ok = okBook && terms.every((t) => text.includes(t));
+          el.hidden = !ok;
+          if (ok) shown++;
+          // Al buscar, abre las fuentes plegadas que contienen el término.
+          el.querySelectorAll('details').forEach((d) => {
+            d.open = terms.length > 0 && terms.some((t) => norm(d.textContent ?? '').includes(t));
+          });
+        }
+        document.querySelectorAll<HTMLElement>('[data-era]').forEach((sec) => {
+          const n = sec.querySelectorAll('.event:not([hidden])').length;
+          sec.hidden = n === 0;
+          const c = document.querySelector(`[data-era-count="${sec.id}"]`);
+          if (c) c.textContent = String(n);
+        });
+        const filtering = terms.length > 0 || on.size < boxes.length;
+        count.textContent = filtering ? `${shown} de ${events.length}` : '';
+        empty.hidden = shown > 0;
+        const url = new URL(location.href);
+        if (q.value) url.searchParams.set('q', q.value); else url.searchParams.delete('q');
+        history.replaceState(null, '', url);
+      }
+      q.value = new URL(location.href).searchParams.get('q') ?? '';
+      q.addEventListener('input', apply);
+      boxes.forEach((b) => b.addEventListener('change', apply));
+      if (q.value) apply();
+
+      addEventListener('keydown', (ev) => {
+        if (ev.key === '/' && document.activeElement !== q) { ev.preventDefault(); q.focus(); }
+        if (ev.key === 'Escape' && document.activeElement === q) { q.value = ''; apply(); q.blur(); }
+      });
+
+      // Resalta en el índice la era que se está leyendo.
+      const links = new Map([...document.querySelectorAll<HTMLAnchorElement>('[data-era-link]')].map((a) => [a.dataset.eraLink, a]));
+      const io = new IntersectionObserver((entries) => {
+        for (const en of entries) if (en.isIntersecting) {
+          links.forEach((a) => a.removeAttribute('aria-current'));
+          links.get(en.target.id)?.setAttribute('aria-current', 'true');
+        }
+      }, { rootMargin: '-20% 0px -70% 0px' });
+      document.querySelectorAll('[data-era]').forEach((s) => io.observe(s));
+
+      // Tema en tres estados: sistema (sin preferencia guardada, sigue a prefers-color-scheme) → claro → oscuro.
+      const THEMES = {
+        system: { icon: '◐', label: 'Tema: el del sistema' },
+        light: { icon: '☀', label: 'Tema: claro' },
+        dark: { icon: '☾', label: 'Tema: oscuro' },
+      } as const;
+      type Theme = keyof typeof THEMES;
+      const toggle = document.querySelector<HTMLButtonElement>('.theme-toggle')!;
+      const current = (): Theme => (localStorage.getItem('theme') as Theme | null) ?? 'system';
+      function setTheme(t: Theme) {
+        const root = document.documentElement;
+        if (t === 'system') { localStorage.removeItem('theme'); delete root.dataset.theme; }
+        else { localStorage.setItem('theme', t); root.dataset.theme = t; }
+        toggle.textContent = THEMES[t].icon;
+        toggle.title = toggle.ariaLabel = `${THEMES[t].label} (pulsa para cambiar)`;
+      }
+      setTheme(current());
+      toggle.addEventListener('click', () => {
+        const order: Theme[] = ['system', 'light', 'dark'];
+        setTheme(order[(order.indexOf(current()) + 1) % order.length]);
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,17 @@
+# Libros de los que se extrae la cronología.
+# pdfPageOffset: página del PDF = página impresa + pdfPageOffset (para localizar los pasajes en sources/text/).
+# file: nombre del fichero en el Codex (codex/content/es/posts/downloads/), lo usa scripts/fetch-sources.sh.
+- id: gazetteer
+  title: Gazetteer de la Marca del Este
+  short: Gazetteer
+  line: Clásicos de la Marca
+  codex: https://codexdelamarca.com/posts/gazetteer/
+  file: gazetteer.pdf
+  pdfPageOffset: 2
+- id: xr1
+  title: XR1 La ciudad de Xorandor
+  short: Xorandor
+  line: Línea XR
+  codex: https://codexdelamarca.com/posts/xr1-la-ciudad-de-xorandor/
+  file: xr1-la-ciudad-de-xorandor.pdf
+  pdfPageOffset: 1
