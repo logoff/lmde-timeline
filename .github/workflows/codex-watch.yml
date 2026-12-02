@@ -1,0 +1,45 @@
+name: Vigilar el Codex
+# Cada día comprueba si hay publicaciones nuevas en el Codex de la Marca (diacritica/codexlmde)
+# y abre una issue con ellas. El listado conocido vive en data/codex-posts.txt.
+on:
+  schedule:
+    - cron: '17 7 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: codex-watch
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Buscar publicaciones nuevas
+        id: check
+        run: |
+          python3 scripts/check-codex.py > report.md
+          if [ -s report.md ]; then echo "new=true" >> "$GITHUB_OUTPUT"; fi
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Abrir issue
+        if: steps.check.outputs.new == 'true'
+        run: |
+          gh label create codex --color 7a2e1f --description "Publicaciones nuevas en el Codex" 2>/dev/null || true
+          gh issue create --title "Nuevas publicaciones en el Codex ($(date -u +%F))" --body-file report.md --label codex \
+            --assignee "$GITHUB_REPOSITORY_OWNER"   # asignarla garantiza la notificación aunque no se vigile el repo
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Guardar el listado
+        # Se guarda tras abrir la issue: si esta falla, mañana se vuelve a avisar.
+        # Los push con GITHUB_TOKEN no disparan otros workflows, así que no hay redespliegue.
+        run: |
+          git diff --quiet data/codex-posts.txt && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Codex: actualizar listado de publicaciones" data/codex-posts.txt
+          git push

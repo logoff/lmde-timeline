@@ -47,6 +47,14 @@ accent-insensitive search (synced to `?q=`), the book filter and the theme toggl
 `src/styles/global.css` (system serif fonts, light and dark themes). The Umami tracker in `src/site.config.mjs` is
 only rendered when `websiteId` is set.
 
+## Codex watcher
+
+`.github/workflows/codex-watch.yml` runs `scripts/check-codex.py` every day (stdlib only, no `npm ci`). The known
+posts are in `data/codex-posts.txt`, one file name per line; some names contain spaces and accents. New posts open
+an issue labelled `codex`, and the list is committed only after the issue exists, so a failure means a repeat
+warning, never a lost one. Post files use CRLF and a BOM. The Codex URL is the file name lowercased with spaces
+turned into hyphens, percent-encoded. `--init` rewrites the list without reporting anything.
+
 ## Deployment
 
 `.github/workflows/build.yml` runs check and build on PRs. On pushes to `master` it also runs
