@@ -36,6 +36,8 @@ Docker build recipe runs as `--user $(id -u):$(id -g)` so `dist/` doesn't end up
 - `sources[].page` is the **printed** page. `data/sources.yaml` `pdfPageOffset` converts it to the PDF page
   (the `sources/text/` file names). Citations link to the book's Codex page, `codex` in `sources.yaml`: the raw PDF
   URLs on media.githubusercontent.com download the file instead of opening it. Check the offset for each new book against a page footer.
+  Books that are not in the Codex (D1 *Dioses y clérigos*, a commercial 2025 book) have no `codex` or `file`:
+  they are cited without a link, and their passages are kept short.
 - Use `note` for anything the books don't state outright: a deduced year, an estimated position or sources that
   disagree. Don't drop a conflicting source; keep both passages and explain the difference in the note.
 - In flow-style YAML lists (`[a, b]`), a comma inside a title splits it into two titles. Use block lists for titles.

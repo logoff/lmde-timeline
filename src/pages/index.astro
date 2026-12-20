@@ -17,7 +17,9 @@ function dateLabel(e) {
 }
 const pageLabel = (p) => (Array.isArray(p) ? `pp. ${p[0]}–${p[1]}` : `p. ${p}`);
 // Enlaza a la ficha del libro en el Codex (descripción y descarga); la página va en el texto del enlace.
+// Los libros que no están en el Codex se citan sin enlace.
 const sourceLink = (passage) => books.get(passage.book).codex;
+const cite = (p) => `${books.get(p.book).short}, ${pageLabel(p.page)}`;
 const eraId = (era) => 'era-' + era.normalize('NFKD').replace(/[^\w]+/g, '-').replace(/-+$/, '').toLowerCase();
 const byEra = ERAS.map((era) => ({ era, id: eraId(era), items: events.filter((e) => e.era === era) })).filter((g) => g.items.length);
 const usedBooks = sources.filter((s) => events.some((e) => e.sources.some((p) => p.book === s.id)));
@@ -106,7 +108,7 @@ const dated = events.filter((e) => e.date).length;
                       )}
                       <blockquote class="passage">
                         <p>{first.text}</p>
-                        <footer><a href={sourceLink(first)} target="_blank" rel="noopener" title={books.get(first.book).title}>{books.get(first.book).short}, {pageLabel(first.page)}</a></footer>
+                        <footer>{sourceLink(first) ? <a href={sourceLink(first)} target="_blank" rel="noopener" title={books.get(first.book).title}>{cite(first)}</a> : <span title={books.get(first.book).title}>{cite(first)}</span>}</footer>
                       </blockquote>
                       {rest.length > 0 && (
                         <details class="more">
@@ -114,7 +116,7 @@ const dated = events.filter((e) => e.date).length;
                           {rest.map((p) => (
                             <blockquote class="passage">
                               <p>{p.text}</p>
-                              <footer><a href={sourceLink(p)} target="_blank" rel="noopener" title={books.get(p.book).title}>{books.get(p.book).short}, {pageLabel(p.page)}</a></footer>
+                              <footer>{sourceLink(p) ? <a href={sourceLink(p)} target="_blank" rel="noopener" title={books.get(p.book).title}>{cite(p)}</a> : <span title={books.get(p.book).title}>{cite(p)}</span>}</footer>
                             </blockquote>
                           ))}
                         </details>
@@ -133,9 +135,9 @@ const dated = events.filter((e) => e.date).length;
 
     <footer class="colophon">
       <p>
-        Textos © sus autores, extraídos de los libros publicados en abierto en el{' '}
+        Textos © sus autores, extraídos de los libros de la Marca, la mayoría publicados en abierto en el{' '}
         <a href="https://codexdelamarca.com/">Codex de la Marca</a>. Fuentes:{' '}
-        {usedBooks.map((b, i) => (<>{i > 0 && ', '}<a href={b.codex}>{b.title}</a></>))}.
+        {usedBooks.map((b, i) => (<>{i > 0 && ', '}{b.codex ? <a href={b.codex}>{b.title}</a> : b.title}</>))}.
       </p>
       <p><a href="https://github.com/logoff/lmde-timeline">Código y datos en GitHub</a>. ¿Falta algo o hay un error? <a href="https://github.com/logoff/lmde-timeline/issues">Abre una incidencia</a>.</p>
     </footer>
