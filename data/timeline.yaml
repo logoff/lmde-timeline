@@ -2,6 +2,152 @@
 # El ORDEN de esta lista es el orden cronológico (también para los eventos sin fecha).
 # date.cv: año del Calendario de Valion (C.V.), entero o [inicio, fin]; date.av: año de la Venganza (Xorandor).
 # period: tramo para eventos sin año concreto. sources[].page: página IMPRESA del libro (ver data/sources.yaml).
+- id: la-esfera-primigenia-estalla
+  titles:
+  - La esfera primigenia estalla («Hágase»)
+  period: Tiempos inmemoriales
+  sources:
+  - book: d1
+    page: 7
+    text: La esfera flotaba inamovible en mitad de la Nada Absoluta cuando un intelecto superior la tocó y susurró…
+      … Hágase… Así, la pequeña esfera de materia, éter y tiempo explosionó, y su infinito contenido se expandió
+      por la Nada Absoluta, tornando la Nada en Algo.
+  note: Primera sección de «Una cronología teogónica», atribuida al archivero visirtaní Korv-Halán. Ninguna sección
+    lleva fecha; el orden es el del libro.
+- id: tiempo-de-primordiales
+  titles:
+  - Tiempo de Primordiales
+  period: Tiempos inmemoriales
+  sources:
+  - book: d1
+    page: 7
+    text: En mitad de esta sopa caótica medraron los Primordiales. […] Los Primordiales camparon a sus anchas por
+      la masa del mundo, haciendo y deshaciendo a su antojo.
+- id: el-hacedor-crea-a-los-muktaatma
+  titles:
+  - El Hacedor despierta y crea a los Muktaatma
+  - Los Muktaatma encierran a los Primordiales en las entrañas del mundo
+  period: Tiempos inmemoriales
+  sources:
+  - book: d1
+    page: 7
+    text: Se prendió la chispa divina y el Hacedor despertó. No le agradó lo que observó y decidió separar el Caos
+      para formar la Ley. Ideó a los Muktaatma y los puso a trabajar.
+  - book: d1
+    page: 8
+    text: Tras una cruenta batalla […] encerraron a los Primordiales en las entrañas de la masa del mundo por siempre,
+      ¿jamás?
+  - book: d1
+    page: 3
+    text: Y tras todo esto, nacieron los Muktaatma. […] el Ego las llamó Fuego, Aire, Tierra, Agua y Éter.
+- id: nacen-los-diez-divinos
+  titles:
+  - Nacen los Diez Divinos
+  - El Hacedor encierra a los Muktaatma y cae en un sueño de mil eternidades
+  - La estela de Aithra da origen a la magia
+  period: Tiempos inmemoriales
+  sources:
+  - book: d1
+    page: 8
+    text: Los Diez Divinos despertaron a la existencia, pero aún pasarían eras antes de ser lo bastante poderosos
+      para articular el Universo y los Planos.
+  - book: d1
+    page: 8
+    text: Tras concluir la tarea, el Hacedor cayó exhausto en un sueño de mil eternidades. Aithra del Éter fue libre
+      de moverse por la masa del mundo, dejando su estela etérica por doquier, y dando origen a la sustancia de
+      la magia.
+  note: El mito del prólogo («Al principio, no había sino Caos», pp. 3-4) cuenta lo mismo con otro orden. Allí el
+    Hacedor encierra a los Muktaatma antes de crear a los dioses.
+- id: llegada-de-la-llama
+  titles:
+  - Llegada de la Llama
+  - Los Primogénitos abandonan la Sombra
+  - Valion prende los Luceros en Esmeril
+  period: Tiempos inmemoriales
+  sources:
+  - book: gazetteer
+    page: 7
+    text: Hubo un tiempo en que todo era oscuridad. Un tiempo lejano y olvidado. Pero en la oscuridad había vida,
+      seres espectrales y cosas aún más horribles, regidas por un poder eterno, malévolo y cruel. Y un día llegó
+      la Llama sobre un carro ígneo tirado por cuatro corceles blancos como la nieve del Liafdag. Y, sobre el carro,
+      Luz, el más poderoso, recto y honesto de los titanes. El fuego de los titanes iluminó la oscuridad de Penumbra,
+      revelando a los Primogénitos, los elfos oscuros doblegados bajo la tiniebla de Espectra. Y, cuando al fin
+      vieron la luz, descubrieron el engaño, pero no todos siguieron el paso de la Llama y abandonaron la Sombra.
+      Y los Primogénitos de la Luz pudieron usar la Llama para prender los Luceros en Esmeril e iluminar el bosque.
+  - book: d1
+    page: 8
+    text: Eones después, Valion se sintió con suficiente poder para crear su Llama, y con el tiempo logró materializarse
+      como un titán, su avatar Luz. Observó la obra de Penumbra y, enfurecido, condujo el Carro Ígneo e iluminó
+      el Caos ensombrecido.
+  note: Texto mítico; el Gazetteer no lo fecha. En la cronología de Xorandor el primer amanecer de Valion ocurre
+    durante el Largo Viaje (-899 a -61 a.V.). El D1 pone la llegada de la Llama antes de que existan los pueblos, como origen de la guerra de Luz y Sombra, y deja la fundación de Esmeril para después de la guerra de los titanes; el Gazetteer la une a los Primogénitos y a Esmeril.
+- id: guerra-de-luz-y-sombra
+  titles:
+  - La guerra de Luz y Sombra (Guerra Cósmica)
+  period: Tiempos inmemoriales
+  sources:
+  - book: d1
+    page: 8
+    text: La Ley y el Caos se enfrentaron en una guerra que duraría eternidades. Penumbra arrojó sus fuerzas sombrías
+      contra Valion, este contraatacó enviando Llama y Luz, y las demás deidades se despertaron por el estruendo.
+  - book: d1
+    page: 44
+    text: De acuerdo a ciertos textos canónicos, la Guerra Cósmica que hubo entre los dioses hace eones se saldó
+      con la victoria de la Llama contra la Sombra.
+  note: El mismo libro da dos desenlaces. La cronología teogónica (p. 8) dice que la guerra acabó en tablas; el
+    apartado de Dregol (p. 44) cita «ciertos textos canónicos» que dan la victoria a la Llama.
+- id: armisticio-de-los-dioses
+  titles:
+  - Armisticio de los dioses
+  - Valion desposa a Aneirin; nacen el día, la noche y el tiempo
+  - La masa del mundo se convierte en Valion
+  period: Tiempos inmemoriales
+  sources:
+  - book: d1
+    page: 8
+    text: Todos los dioses firmaron un armisticio y se repartieron las tareas para reconstruir la obra de Su Padre.
+      […] Valion se unió a Aneirin y dieron lugar al ciclo del día y la noche y con ellos, el tiempo.
+  - book: d1
+    page: 8
+    text: El trabajo conjunto de las deidades separó las aguas de la tierra, iluminó el cielo, dio forma a las montañas,
+      hizo germinar los bosques… La masa del mundo se convirtió en Valion.
+  note: Penumbra se retira a las Sombras, Orcus al Necroplano y Taranis al Edén Tormentoso.
+- id: los-primeros-dragones
+  titles:
+  - El grito de los Muktaatma materializa los huevos de los primeros dragones
+  period: Tiempos inmemoriales
+  sources:
+  - book: d1
+    page: 8
+    text: El poder en la voz de los entes elementales primigenios llegó hasta Valion, mezclándose con el éter mágico,
+      y materializando los huevos de los primeros dragones. Siglos después eclosionarían.
+- id: nacen-los-pueblos
+  titles:
+  - Los dioses crean a los primeros pueblos
+  period: Tiempos inmemoriales
+  sources:
+  - book: d1
+    page: 8
+    text: Las deidades de la Ley crearon a los elfos, quienes fueron los primeros en ver la luz de Valion, y se establecieron
+      en los bosques. Después llegaron los enanos […]. Por su parte, los dioses del Caos crearon a los elfos oscuros,
+      los orcos, los gnolls…
+  - book: d1
+    page: 8
+    text: Nadie sabe de dónde salieron los gnomos. Ni siquiera los propios gnomos.
+- id: penumbra-crea-razas-en-su-palacio-de-las-sombras
+  titles:
+  - Penumbra crea razas en su Palacio de las Sombras
+  period: Tiempos inmemoriales
+  sources:
+  - book: xr1
+    page: 4
+    text: En épocas pretéritas e incognoscibles, Penumbra crea en su Palacio de las Sombras a multitud de razas
+      destinadas a servirle. Tras instruirles en los caminos de la maldad, los deja sueltos por la Suboscuridad
+      (llamada también Reino Subterráneo), para que prosperen y pongan en práctica sus lecciones.
+  - book: d1
+    page: 44
+    text: No se puede decir que Penumbra no se sintiese como en casa en la Suboscuridad, de modo que en parte como
+      entretenimiento y en parte para mitigar su soledad, Penumbra insufló la vida a los elfos oscuros.
 - id: fragmentacion-del-gran-continente
   titles:
   - Fragmentación del gran continente en Valion, Cirinea, Zafiria y Ziyarid
@@ -22,25 +168,11 @@
       de continuos enfrentamientos fueron distanciando a las gentes de ambos márgenes. El gran río, como si escuchara
       el lamento de sus pobladores, creció y fue aumentando su caudal hasta que las tierras de Cirinea se resquebrajaron,
       comenzando una lenta deriva que duró miles de años.
-  note: Las dos fuentes difieren en la escala (millones de años frente a "los albores de la civilización").
-- id: llegada-de-la-llama
-  titles:
-  - Llegada de la Llama
-  - Los Primogénitos abandonan la Sombra
-  - Valion prende los Luceros en Esmeril
-  period: Tiempos inmemoriales
-  sources:
-  - book: gazetteer
-    page: 7
-    text: Hubo un tiempo en que todo era oscuridad. Un tiempo lejano y olvidado. Pero en la oscuridad había vida,
-      seres espectrales y cosas aún más horribles, regidas por un poder eterno, malévolo y cruel. Y un día llegó
-      la Llama sobre un carro ígneo tirado por cuatro corceles blancos como la nieve del Liafdag. Y, sobre el carro,
-      Luz, el más poderoso, recto y honesto de los titanes. El fuego de los titanes iluminó la oscuridad de Penumbra,
-      revelando a los Primogénitos, los elfos oscuros doblegados bajo la tiniebla de Espectra. Y, cuando al fin
-      vieron la luz, descubrieron el engaño, pero no todos siguieron el paso de la Llama y abandonaron la Sombra.
-      Y los Primogénitos de la Luz pudieron usar la Llama para prender los Luceros en Esmeril e iluminar el bosque.
-  note: Texto mítico; el Gazetteer no lo fecha. En la cronología de Xorandor el primer amanecer de Valion ocurre
-    durante el Largo Viaje (-899 a -61 a.V.).
+  - book: d1
+    page: 45
+    text: Este vasto territorio, repleto de civilizaciones, se separó de la masa continental de Valion debido a
+      un terrible cataclismo acaecido hace más tiempo del que alcanzan los documentos históricos.
+  note: Las dos fuentes difieren en la escala (millones de años frente a "los albores de la civilización"). Va después de la creación de los pueblos porque el Gazetteer (p. 124) habla de los primeros habitantes. El D1 atribuye la separación de Zafiria a un cataclismo.
 - id: gran-cataclismo
   titles:
   - El Gran Cataclismo
@@ -74,16 +206,49 @@
       simas volcánicas abiertas tras semanas de intensos movimientos de tierra. De aquella catástrofe natural nació
       también la isla archipiélago de Taranga, al oeste de la selva de Ofir.
   note: No queda claro si es el mismo Gran Cataclismo.
-- id: penumbra-crea-razas-en-su-palacio-de-las-sombras
+- id: resurgir-de-los-primordiales-y-guerra-de-los-titanes
   titles:
-  - Penumbra crea razas en su Palacio de las Sombras
+  - Resurgir de los Primordiales
+  - Los dioses crean a los titanes
+  - Los titanes vuelven a encerrar a los Primordiales
   period: Tiempos inmemoriales
   sources:
-  - book: xr1
-    page: 4
-    text: En épocas pretéritas e incognoscibles, Penumbra crea en su Palacio de las Sombras a multitud de razas
-      destinadas a servirle. Tras instruirles en los caminos de la maldad, los deja sueltos por la Suboscuridad
-      (llamada también Reino Subterráneo), para que prosperen y pongan en práctica sus lecciones.
+  - book: d1
+    page: 8
+    text: Siendo los pueblos aún muy jóvenes y sin memoria, y a causa de las heridas que la Guerra de Luz y Sombra
+      dejó en su devastación en el mundo, los Primordiales aprovecharon el debilitamiento de sus cadenas y se liberaron.
+  - book: d1
+    page: 8
+    text: El enfrentamiento se prolongó durante una era, y concluyó con el encarcelamiento del último Primordial
+      de nuevo en las entrañas del mundo.
+  note: Según el D1, las deidades crearon a los titanes «inspirados en el primero de todos ellos, Luz».
+- id: nace-la-marca-de-los-titanes
+  titles:
+  - Los titanes se retiran al norte; nace la Marca de los Titanes
+  - Origen de los gigantes
+  period: Tiempos inmemoriales
+  sources:
+  - book: d1
+    page: 9
+    text: Con el tiempo, se formó una muralla de hielo entre sus dominios y el resto de Valion, y comenzaron a llamarlo
+      la Marca de los Titanes. […] Algunos titanes engendraron descendencia, dando nacimiento a la especie de los
+      gigantes.
+- id: nacimiento-de-tzar
+  titles:
+  - Nacimiento de Tzar, el Dragón Bicéfalo
+  period: Tiempos inmemoriales
+  sources:
+  - book: d1
+    page: 37
+    text: Elevan sus plegarias a una deidad joven, nacida con posterioridad a los dioses principales, pero que se
+      ha hecho un hueco entre ellos. […] estos miran con recelo al recién llegado y milenios después aún tratan
+      de entenderlo.
+  - book: d1
+    page: 38
+    text: Creado a partir de la fe, la esperanza y el anhelo, el dragón bicéfalo se hizo carne al abandonar el Plano
+      de las Ideas y se presentó, majestuoso y terrible, portador de esperanza y pesadumbre.
+  note: Sin fecha; posición estimada. El mito sitúa su nacimiento cuando los pueblos ya han poblado el mundo y luchan
+    entre sí, y el libro dice que ocurrió hace «milenios».
 - id: los-arkenai-encuentran-y-colonizan-shar-drosa
   titles:
   - Los Arkenai encuentran y colonizan Shar-drosa
@@ -384,6 +549,24 @@
       y estructuras: Us Vecal, la Pirámide Negra, el palacio del Príncipe y los cuarteles de la Guardia Sombría.
       Los oficiales que atienden estos últimos comienzan de inmediato su función de encontrar y entrenar duzari
       que sirvan de ejército personal del príncipe.'
+- id: fundacion-de-esmeril
+  titles:
+  - Valion lleva la Llama al bosque y funda Esmeril
+  - Comienza el Calendario de Valion
+  date:
+    cv: 1
+  sources:
+  - book: d1
+    page: 9
+    text: Valion, en su inmensa piedad, llevó la Llama a un gran bosque y levantó una ciudad que llamó Esmeril. […]
+      Comenzó a escribirse el calendario de Valion.
+  - book: xr1
+    page: 5
+    text: El año de la Venganza 1 es el año -70 del CV de Valion, pues este comienza cuando los elfos fundan Esmeril,
+      tras haber renunciado a la sombra.
+  note: El año 1 se deduce porque el calendario empieza con la fundación. En el D1 la fundación sigue de inmediato
+    al regreso de los pueblos tras la guerra de los titanes; los otros libros ponen más de un milenio de historia
+    entre una cosa y otra (Xorandor ya existe en el −1384 C.V.).
 - id: prosperidad-de-los-pueblos-de-losang-y-nirmala
   titles:
   - Prosperidad de los pueblos de Losang y Nirmala
@@ -1178,6 +1361,16 @@
       se fundó oficialmente la nación de Dormunder. Tras la guerra, se reconstruyó la ciudad de Caradoc, capital
       de la nueva nación.
   note: Sin año. Ha de ser posterior a 393 C.V. porque interviene la República de Salmanasar.
+- id: dos-kobolds-bajo-una-capa-son-maese-tiniebla
+  titles:
+  - Dos kobolds bajo una capa ejercen de maese tiniebla, líder de la fe de Penumbra
+  date:
+    cv: [506, 508]
+  sources:
+  - book: d1
+    page: 33
+    text: El llamado maese tiniebla, el cual puede ser un hombre, una mujer… o dos kobolds uno subido sobre otro
+      bajo una capa, tal y como sucedió entre los años 506 y 508 c.V.
 - id: batalla-del-sagrario-o-batalla-de-los-tres-ejercitos
   titles:
   - Batalla del Sagrario o Batalla de los Tres Ejércitos

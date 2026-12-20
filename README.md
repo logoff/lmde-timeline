@@ -13,7 +13,8 @@ acontecimiento cita su fuente y página, con enlace a la ficha del libro en el C
   no tienen año. Cada uno tiene `date` (año C.V., y a.V. si viene de Xorandor) o `period` (tramo), uno o varios
   `sources` (libro, página impresa y pasaje) y, si hace falta, una `note` que explica una fecha deducida, una posición
   estimada o una contradicción entre fuentes.
-- `data/sources.yaml`: los libros, con el desfase entre la página impresa y la del PDF.
+- `data/sources.yaml`: los libros, con el desfase entre la página impresa y la del PDF. Los que no están en el Codex
+  (D1 *Dioses y clérigos*) no llevan `codex` ni `file`: se citan sin enlace y con pasajes breves.
 - Calendarios: C.V. (Calendario de Valion, empieza con la fundación de Esmeril) y a.V. (año de la Venganza, de los
   elfos oscuros). 1 a.V. = −70 C.V. y no hay año 0 (XR1, p. 7).
 

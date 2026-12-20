@@ -25,8 +25,9 @@ const Source = z.object({
   title: z.string(),
   short: z.string(),
   line: z.string(),
-  codex: z.url(),
-  file: z.string(),
+  // codex y file solo existen para los libros publicados en el Codex.
+  codex: z.url().optional(),
+  file: z.string().optional(),
   pdfPageOffset: z.number().int(),
 });
 const Passage = z.object({

@@ -15,3 +15,9 @@
   codex: https://codexdelamarca.com/posts/xr1-la-ciudad-de-xorandor/
   file: xr1-la-ciudad-de-xorandor.pdf
   pdfPageOffset: 1
+# D1 no está en el Codex (libro comercial de 2025): sin codex ni file, citas breves.
+- id: d1
+  title: D1 Dioses y clérigos
+  short: Dioses y clérigos
+  line: Clásicos de la Marca
+  pdfPageOffset: 2
