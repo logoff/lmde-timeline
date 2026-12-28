@@ -54,7 +54,9 @@ only rendered when `websiteId` is set.
 `.github/workflows/codex-watch.yml` runs `scripts/check-codex.py` every day (stdlib only, no `npm ci`). The known
 posts are in `data/codex-posts.txt`, one file name per line; some names contain spaces and accents. New posts open
 an issue labelled `codex`, and the list is committed only after the issue exists, so a failure means a repeat
-warning, never a lost one. Post files use CRLF and a BOM. The Codex URL is the file name lowercased with spaces
+warning, never a lost one. `master` only takes PRs (ruleset), so the list goes to the `codex-watch` branch and a PR
+from it; while that PR is open the watcher compares against that branch, so it doesn't repeat the issue. This needs
+"Allow GitHub Actions to create and approve pull requests" turned on in the repo settings. Post files use CRLF and a BOM. The Codex URL is the file name lowercased with spaces
 turned into hyphens, percent-encoded. `--init` rewrites the list without reporting anything.
 
 ## Deployment
