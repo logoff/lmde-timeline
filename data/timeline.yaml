@@ -134,6 +134,17 @@
   - book: d1
     page: 8
     text: Nadie sabe de dónde salieron los gnomos. Ni siquiera los propios gnomos.
+- id: despierta-gir-valaz-el-primer-nacido
+  titles:
+  - Despierta Gir-Valaz, el Primer Nacido de los elfos
+  period: Tiempos inmemoriales
+  sources:
+  - book: g4
+    page: 2
+    text: En el centro de la copa se encuentra el mausoleo de Gir-Valaz, el elfo primigenio. Al ser el primero en despertar,
+      se cuenta que amaneció a la luz del sol con una gema en una mano y una semilla en la otra, que siempre lo acompañaron
+      en su extensa vida.
+  note: Sin fecha. Se coloca junto al nacimiento de los pueblos porque G4 lo llama el primer elfo en despertar.
 - id: penumbra-crea-razas-en-su-palacio-de-las-sombras
   titles:
   - Penumbra crea razas en su Palacio de las Sombras
@@ -325,6 +336,15 @@
       creando las Puertas y funda la Academia de Zhaun, con el fin de entrenar de la mejor manera posible a cuantos
       puedan combatir las amenazas. También se instauran el sistema de patrullas de túnel, que se ha mantenido vigente
       hasta la época actual, y el sistema de esclavitud.
+  - book: xr2
+    page: 10
+    text: Guerra contra los aboleth (años -1198 a -987 AV)
+  - book: xr2
+    page: 60
+    text: Fundada poco después de la intrusión aboleth en este plano de existencia (-1192 AV), la familia debe su título
+      al arrojo que demostraron durante esta guerra.
+  note: 'XR2 da dos años para el inicio: −1198 AV en su tabla de épocas (p. 10), igual que XR1, y −1192 AV al contar el
+    origen de la casa Gress (p. 60).'
 - id: construccion-de-orbinthig-en-xorandor-templo-a-penumbra
   titles:
   - Construcción de Orb’Inthig en Xorandor, templo a Penumbra
@@ -372,6 +392,61 @@
       Penumbra guía hacia la superficie a todas las razas que creó en la oscuridad del mundo, entre los que destacan los elfos oscuros. Estas empiezan a asentarse en ella. Horrorizada por la educación cruel y violenta que Penumbra ha dado a sus criaturas, Aneirin, la diosa luna, intenta enseñarles un nuevo credo, uno de compasión y bondad. Aquellos que empiezan a adorarla son muertos por sus semejantes, cuya inmensa mayoría siguen adorando a Penumbra.
 
       Al poco, el dios del Sol Valion, cubre la superficie con su primer amanecer, desterrando del mismo las sombras tejidas por la diosa del mal. Muchos de los hijos de Penumbra huyen de miedo, pero muchos empiezan a adorar a la Llama y a Aneirin, cambiando su pensamiento malvado por uno bondadoso. Penumbra les condena por su herejía y mientras ella combate a los dioses del bien en el cielo, los hijos que le son leales, encabezados por los elfos oscuros, atacan a los herejes. Es esta la conocida como Guerra de los Hermanos.
+- id: la-reina-de-ibnaz-encierra-a-los-dioses-de-piedra
+  titles:
+  - La reina de Ibnaz se sacrifica para encerrar al ejército de los Dioses de Piedra en la Lágrima de Zurâh
+  - Amân-Ibramûn construye el Sello del Profeta para proteger la Lágrima
+  period: Antes del Calendario de Valion
+  sources:
+  - book: ct2
+    page: 3
+    text: Hace milenios, la reina de Ibnaz se sacrificó para encerrar al ejército de los Dioses de Piedra en la Lágrima
+      de Zurâh. Por desgracia, esta reliquia era tremendamente frágil y se podía romper con suma facilidad. Para preservarla,
+      Amân-Ibramûn, uno de los hijos de la inmortal Zurâh, construyó el Sello del Profeta, un contenedor que la protegería
+      hasta descubrir un modo de acabar con esa maldad encadenada.
+  note: CT2 solo dice «hace milenios»; la posición es estimada.
+- id: gir-valaz-duerme-y-nace-el-primer-tal-gorn
+  titles:
+  - Gir-Valaz se entrega al sueño eterno
+  - De su semilla nace el Tal’Gorn primigenio, centro de Arbórea y de Läek-Nir
+  period: Antes del Calendario de Valion
+  sources:
+  - book: g4
+    page: 2
+    text: Pasaron milenios y milenios de una existencia a veces plácida y a veces convulsa, y el primero en despertar decidió
+      abandonar por fin este mundo dejándose vencer por el sueño que atenaza a los seres inmortales cuando ya han visto
+      y conocido todo lo que existe.
+  - book: g4
+    page: 2
+    text: Tomando su gema en una mano y la semilla en la otra, cerró los ojos para soñar por primera y última vez en toda
+      su vida. De ese sueño eterno y de esa semilla surgió el primer Tal’Gorn, el primigenio y más grande de los árboles.
+  note: 'Sin fecha: milenios después del despertar de Gir-Valaz. Posición estimada.'
+- id: la-bruma-invade-arborea-y-exodo-de-laek-nir
+  titles:
+  - Una bruma tóxica invade Arbórea y enferma a los Tal’Gorn
+  - Éxodo de los elfos de Läek-Nir
+  - Los que se quedan se convierten en los elfos de la bruma
+  period: Antes del Calendario de Valion
+  sources:
+  - book: g4
+    page: 3
+    text: Siglos antes del abandono de la ciudad por la mayor parte de los elfos, una extraña y espesa bruma inundó Arbórea.
+  - book: g4
+    page: 3
+    text: Tras los primeros siglos desde la aparición de la bruma, un número cada vez mayor de árboles comenzó a perder
+      su vitalidad.
+  - book: g4
+    page: 2
+    text: En estos bosques de legendarios árboles gigantes, los Tal’Gorns, se erigía antaño la ciudad élfica de Läek-Nir,
+      ahora abandonada tras el éxodo de los elfos. Tras su partida, y durante varios siglos, el bosque ha estado cubierto
+      por una espesa bruma que a duras penas deja ver la copa de los gigantescos árboles.
+  - book: g4
+    page: 33
+    text: Una vez el Primer Nacido decidió pasar al sueño eterno y ser confinado por los clanes élficos en el mausoleo del
+      Tal’Gorn Primigenio, el antiguo mal de la corrupción, que se encuentra en permanente vigilancia de todas las criaturas
+      feéricas, consiguió medrar lentamente.
+  note: 'Sin fecha. G4 solo encadena plazos: siglos desde el sueño de Gir-Valaz hasta la bruma, siglos más hasta el Éxodo
+    y varios siglos desde entonces hasta la aventura. Posición estimada.'
 - id: guerra-del-farallon-de-los-gigantes
   titles:
   - Guerra del Farallón de los Gigantes
@@ -499,6 +574,93 @@
     text: Los primeros habitantes de la tierra de Kondo llegaron desde las llanuras de Kang en tiempos de la Sombra,
       navegando a través del estrecho brazo de mar que separa el archipiélago del continente. Con el tiempo, estos
       primeros pobladores se fueron asentando en las islas y crearon sus propias tradiciones y costumbres.
+- id: imperio-ashur-en-visirtan
+  titles:
+  - El Imperio ashur (los editas) domina las tierras de Visirtán
+  period: Antes del Calendario de Valion
+  sources:
+  - book: g5
+    page: 10
+    text: El ashur fue un imperio humano que se extendió más allá de las montañas de Malamir y de las llanuras de Nirmala.
+      Sus líderes eran sacerdotes de barbas largas y ensortijadas y sombreros altos y cilíndricos que veneraban a la oscuridad
+      y a la vileza, a todo lo indigno y abyecto. Pese a ello, eran poderosos.
+  - book: g5
+    page: 10
+    text: Unos los llaman ashur y los acusan de perversidad e idolatría. Otros, en susurros, los llaman editas y dicen que
+      llegaron en algún momento a nuestra tierra tras atravesar las mismas fronteras de la realidad.
+  note: Sin fecha; es anterior a su caída, que G5 sitúa entre 700 y 500 años antes de la Hégira.
+- id: cae-el-imperio-ashur
+  titles:
+  - Cae el Imperio ashur, devorado por sus aliados thueba y hombres escorpión
+  - Los rocs vencen a los dragones por los cielos de Visirtán
+  - Los refugiados del desierto de Calvera ven a la primera profeta venida de Quimim
+  date:
+    cv: [-490, -290]
+    approx: true
+  sources:
+  - book: g5
+    page: 11
+    text: El Imperio ashur se desmorona, con sus últimos gobernantes y su dinastía regente devorados por sus antiguos aliados
+      thueba y hombres escorpión. Los esclavos y el pueblo sometido se dispersan y esconden, temiendo que el régimen de
+      terror pueda regresar.
+  - book: g5
+    page: 11
+    text: Cuentan algunas de nuestras más hermosas poesías que en esta época, cuando la magia era más intensa y todos los
+      seres eran dignos de Ishtar, los emplumados rocs y los ardientes dragones se disputaron la supremacía de los cielos
+      de Visirtán.
+  - book: g5
+    page: 11
+    text: En algún lugar del desierto de Calvera, los refugiados huidos de las metrópolis ashur divisan a la primera profeta
+      venida de Quimim. Por primera vez se señala a la Estrella y se habla de la esperanza y la concordia que en su destello
+      se manifiesta.
+  note: G5 lo pone en el tramo «700-500 años A. H.». G5 fecha en años de la Hégira (A. H., antes; D. H., después), que empieza
+    con la dinastía de los califas y la capitalidad de Urusal-din (p. 11). El Gazetteer pone el nombramiento de Seif-Al-Din
+    como califa y la fundación de Urusal-din en el 211 C.V., así que se toma 1 D.H. = 211 C.V. La conversión es deducida.
+- id: el-primer-profeta-sale-de-quimim
+  titles:
+  - El primer profeta sale de Quimim
+  - Empieza la era con la que cuentan los años los eruditos de Ishtar
+  date:
+    cv: -460
+    approx: true
+  sources:
+  - book: g5
+    page: 18
+    text: Los eruditos de nuestra fe comenzaron a contar los años —y así ha de seguir haciéndose— desde el día en el que
+      el primer profeta puso el pie fuera de Quimim, lo que haría que este fuera el año 997 de nuestra feliz era.
+  - book: g5
+    page: 11
+    text: la fundación de la dinastía de nuestros califas y la capitalidad de Urusal-din marcan el inicio de nuestro calendario,
+      hace ya 327 años.
+  note: 'Año deducido. El presente de G5 es el año 997 de esa era y el 327 de la Hégira, así que el profeta salió de Quimim
+    unos 670 años antes de la Hégira: hacia el −460 C.V. con 1 D.H. = 211 C.V. Cae dentro del tramo en el que G5 pone la
+    llegada de la primera profeta.'
+- id: evrem-al-tasarakh-y-la-ciudad-de-cobre
+  titles:
+  - La jann Evrem al-Tasarakh alza la ciudad de cobre y reclama Visirtán para los genios
+  - Sulaimán al-Sayf unifica a los fieles de la Estrella y derrota a la jann
+  - 'Hasan al-Qadim encuentra la montaña negra: nacen los nizaríes'
+  date:
+    cv: [-290, 11]
+    approx: true
+  sources:
+  - book: g5
+    page: 11
+    text: Evrem al-Tasarakh, magnética jann, convence a una hueste de genios para que reclamen las tierras de Visirtán.
+      La magia de la estirpe elemental crea en una noche la ciudad de cobre y sobre las razas mortales cae el ultimátum
+      de sometimiento o muerte. Es Sulaimán al-Sayf —la tradición dice que era ascendente por vía materna de Seif-Al-Din—
+      quien unifica a los fieles de la sublime Estrella y doblega a la jann y a toda su horda.
+  - book: g5
+    page: 11
+    text: Hasan al-Qadim y su pueblo encuentran la montaña negra y se asientan en su cúspide aplanada. Nacen los nizaríes,
+      los asesinos en la sombra.
+  - book: g5
+    page: 26
+    text: Se dice que los nizaríes provienen de una tribu bereber que se topó con Almahut hace siete siglos. El sabio rector
+      de esa tribu, que la Historia recuerda como Hasan al-Qadim, leyó en las estrellas y en los surcos en la arena que
+      su sino era abandonar su vida transhumante y asentarse en ese pico romo
+  note: G5 lo pone en el tramo «500-200 años A. H.» (conversión deducida, ver «Cae el Imperio ashur»). Los «siete siglos»
+    de los nizaríes (p. 26), contados desde el 327 D.H., dan hacia el −160 C.V., dentro del tramo.
 - id: fin-del-largo-viaje-de-las-razas-de-la-suboscuridad
   titles:
   - Fin del Largo Viaje de las razas de la Suboscuridad
@@ -588,6 +750,27 @@
     page: 77
     text: En la primera década del calendario de Valion, el mítico maharajá Gurudas (de la casta de los kunderan
       del valle de Nirmala) reunió a los clanes de los llanos y fundó la ciudad estado de Sundar.
+- id: campana-contra-los-clanes-paganos-de-visirtan
+  titles:
+  - Beduinos y milicias visirtaníes vencen a los clanes paganos; de los supervivientes descienden los ramah
+  - Palmira se convierte en ciudad
+  date:
+    cv: [11, 210]
+    approx: true
+  sources:
+  - book: g5
+    page: 11
+    text: Las tribus de beduinos y las milicias de las ciudades visirtaníes inician una campaña contra los clanes supersticiosos
+      que dieron la espalda a Ishtar. La guerra es dura, pero la victoria resulta inevitable ante estos grupos desorganizados
+      y suspicaces unos respecto a otros. Solo un puñado de ellos sobrevive al norte y de estos descienden los ramah, a
+      los que se respeta si no son beligerantes.
+  - book: g5
+    page: 11
+    text: El asentamiento de Palmira toma su categoría de noble ciudad, acaso la más ilustrada de Visirtán. Su alianza con
+      los nómadas de la región fortalece a la ciudad y ofrece seguridad a los clanes bereberes.
+  note: G5 lo pone en el tramo «200-1 años A. H.». G5 fecha en años de la Hégira (A. H., antes; D. H., después), que empieza
+    con la dinastía de los califas y la capitalidad de Urusal-din (p. 11). El Gazetteer pone el nombramiento de Seif-Al-Din
+    como califa y la fundación de Urusal-din en el 211 C.V., así que se toma 1 D.H. = 211 C.V. La conversión es deducida.
 - id: batalla-entre-los-trasgos-y-los-elfos
   titles:
   - Batalla entre los trasgos y los elfos
@@ -770,6 +953,12 @@
     text: Un terremoto destruye la zona sureste de la ciudad y acaba con cientos de xorandyri. Una vez despejados
       los restos del derrumbe, hallan una nueva red de galerías. Estas poseen ricos depósitos de metales preciosos
       dejados al descubierto por las fracturas producidas por el temblor.
+  - book: xr2
+    page: 49
+    text: En el año 192 AV, un grave temblor sacudió la ciudad, derrumbando varios de sus edificios y destruyendo galerías
+      y túneles enteros. Sin embargo, cuando los xorandyri retiraron los escombros, se dieron cuenta de que el terremoto
+      no iba a ser perjudicial para la ciudad, al fin y al cabo.
+  note: En XR2 es el origen de la casa Sarn.
 - id: guerra-del-guante-de-hierro
   titles:
   - Guerra del Guante de Hierro
@@ -813,6 +1002,10 @@
     page: 7
     text: Tiene lugar el Siglo del Edicto, por el que Xorandor entra en una época de estasis política, con un desarrollo
       mágico y económico sin precedentes.
+  - book: xr2
+    page: 10
+    text: Siglo del Edicto (216 a 316 AV)
+  note: 'XR2 da su final: 316 AV (245 C.V.).'
 - id: fundacion-de-utmose
   titles:
   - Fundación de Utmose
@@ -991,6 +1184,56 @@
     text: |-
       Pero en el año 211 C.V., después de que una hueste ungolita destruyera varios asentamientos tribales en el norte de Eretria, Seif-Al-Din, jefe de la cabila de los urusales, la más antigua y respetada, reunió a todos las pueblos al sur de los picos de Malamir, en el extremo oriental del desierto de Eretria;
       aquel encuentro sería conocido como el Concilio de Calvera. Tras varios días de negociaciones, el resto de caudillos tribales nombraron a Seif-Al-Din califa, sucesor en la tierra de Ishtar, y decidieron llamar a su territorio Visirtán (mar de arena), para fundar poco después Urusal-Din (templo de la fe) como capital del reino. Como califa, Seif-Al-Din, pasó a convertirse en líder espiritual y político de la umma, es decir, la comunidad de las cabilas de Eretria unificadas en torno al gran califa designado por todos los jeques tribales en asamblea de notables.
+  - book: g5
+    page: 12
+    text: Tras una serie de incursiones de salvajes ungolitas en la frontera norte, las tribus nómadas y los asentamientos
+      sedentarios se reúnen en el llamado Concilio de Calvera a fin de potenciar la colaboración mutua y coordinar las defensas
+      del pueblo cobijado por Ishtar. En esta asamblea se establecen las bases del moderno Visirtán y se nombra a Seif-Al-Din,
+      promotor de la reunión, primer califa. Su primera resolución determina establecer la capital en Urusal-din.
+  note: G5 lo pone en el año 1 de su calendario, la Hégira (p. 11); de ahí sale la conversión 1 D.H. = 211 C.V. que se usa
+    para fechar los demás hechos de G5.
+- id: adhara-bent-samir-abandona-visirtan
+  titles:
+  - Adhara bent Samir parte hacia el este a lomos de Al-aswad y no vuelve
+  - Unos aventureros anónimos salvan a los poblados del este de los nasnas
+  date:
+    cv: 211
+  sources:
+  - book: g5
+    page: 12
+    text: Adhara bent Samir, una de nuestras más recordadas heroínas, abandona Visirtán para no volver. Ella, para mayor
+      gloria de Ishtar, defendió nuestra frontera norte en tiempos de infortunio, dispersó a una partida de nizaríes disfrazados
+      de beduinos que pretendía derrocar a la regente y sometió a una alianza de shaitáns determinados a convertir el Califato
+      en cenizas.
+  - book: g5
+    page: 12
+    text: Una partida de aventureros anónimos protege los poblados del este de una mesnada desordenada y avasalladora de
+      nasnas. Se atribuye a los mismos héroes la victoria sobre Akram al-Fayiz, un fiero djinn dispuesto a someter al Califato
+      con su ejército de homúnculos de arena, o el derrocamiento de un visir usurpador de Amazuz
+  note: G5 los pone en el «año 1» de la Hégira, junto al Concilio de Calvera (211 C.V., conversión deducida).
+- id: silas-y-el-asesinato-del-califa-abdula-i
+  titles:
+  - Silas, la luna roja, trae un año de sequía, penurias y razias
+  - Jabalah ibn Kateb asesina al califa Abdula I
+  - Una flota pirata saquea Amazuz
+  date:
+    cv: [211, 310]
+    approx: true
+  sources:
+  - book: g5
+    page: 12
+    text: Sin embargo, la visión en los cielos de Silas, la rojiza luna del desasosiego, arrastra un año de sequía, penurias,
+      enfermedad y razias extranjeras. El hecho más dramático que el agorero astro trae consigo es el asesinato del califa
+      Abdula I a manos de Jabalah ibn Kateb, un verdiche alienado, devoto de una secta que considera la construcción de
+      Urusal-din una ofensa mayúscula contra la Diosa, pues «solo Quimim es patria».
+  - book: g5
+    page: 12
+    text: Una flota pirata ataca Amazuz. Cientos de personas mueren o son capturadas para ser vendidas como esclavas en
+      los días que dura el pillaje.
+  note: G5 lo pone en el tramo «1-100 años D. H.», con la fundación de Ôsman. G5 fecha en años de la Hégira (A. H., antes;
+    D. H., después), que empieza con la dinastía de los califas y la capitalidad de Urusal-din (p. 11). El Gazetteer pone
+    el nombramiento de Seif-Al-Din como califa y la fundación de Urusal-din en el 211 C.V., así que se toma 1 D.H. = 211
+    C.V. La conversión es deducida.
 - id: arrasamiento-de-robleda
   titles:
   - Arrasamiento de Robleda
@@ -1136,6 +1379,22 @@
       País de Nirmala, que tuvo lugar en un paso que cruzaba el extremo oeste de la selva de Bandaraji. Aquella
       zona se conocía desde antiguo como Narasimban, “Tierra Norteña” en la lengua nirmalí. Allí se construyó un
       bastión y fue bautizado como Rangaraján, que acabaría siendo conocida como “la ciudad de los ejércitos”.
+- id: nacen-las-gemelas-de-malkia-sor-ekal
+  titles:
+  - Nacen las gemelas de la matrona Malkia Sor´Ekal, tocadas por Dregol antes de nacer
+  - Origen de las casas Ziel´Gar y Karekoss
+  date:
+    cv: 240
+    av: 311
+  sources:
+  - book: xr2
+    page: 67
+    text: En el año 311 AV, cuando el Siglo del Edicto estaba terminando, la madre matrona Malkia Sor´Ekal quedó encinta
+      de lo que los físicos y clérigas de la ciudad indicaron que era una niña.
+  - book: xr2
+    page: 67
+    text: La bebé no venía sola, sino acompañada de una hermana gemela que también poseía el poder de Dregol.
+  note: Ya sumas sacerdotisas, las gemelas acusan a su madre de herejía; de ahí salen las dos casas. XR2 no fecha esa parte.
 - id: batalla-de-kusandra
   titles:
   - Batalla de Kusandra
@@ -1177,6 +1436,30 @@
       objetivo de la confederación era la destrucción de más casas, las labores de espionaje defensivo de varias
       de estas evitan los ataques o los rechazan. Este acuerdo recibió el nombre del Pacto de los Débiles y, tras
       ser aplicado, desaparece.
+- id: abdicacion-de-bashir-iii
+  titles:
+  - El califa Bashir III abdica en su sobrino y se retira a Nisaa
+  - Una hueste de thueba asalta Ôsman
+  - La ifrit Sobeida al-Kadhaab se hace pasar por el avatar de Ishtar
+  date:
+    cv: [310, 410]
+    approx: true
+  sources:
+  - book: g5
+    page: 12
+    text: El reinado de Bashir III llega a su fin con su abdicación en favor de su sobrino predilecto. A este califa debemos
+      la construcción de Ûr-gumla, las alianzas con los sultanatos del Almuhit, las victorias sobre los toscos bárbaros
+      del norte y la construcción de las universidades de Urusal-din.
+  - book: g5
+    page: 12
+    text: Un asalto de una hueste de thueba es rechazada a duras penas en Ôsman.
+  - book: g5
+    page: 12
+    text: Sobeida al-Kadhaab, una ifrit particularmente retorcida, se manifiesta ante algunos pueblos de la sabana presentándose
+      como el avatar de la auténtica Ishtar.
+  note: G5 lo pone en el tramo «100-200 años D. H.». G5 fecha en años de la Hégira (A. H., antes; D. H., después), que empieza
+    con la dinastía de los califas y la capitalidad de Urusal-din (p. 11). El Gazetteer pone el nombramiento de Seif-Al-Din
+    como califa y la fundación de Urusal-din en el 211 C.V., así que se toma 1 D.H. = 211 C.V. La conversión es deducida.
 - id: prosperidad-de-nirmala-y-relaciones-con-visirtan-y-losang
   titles:
   - Prosperidad de Nirmala, y relaciones con Visirtán y Losang
@@ -1226,6 +1509,12 @@
       rodeaban el desierto, lo que a su vez facilitaba la defensa del país. De este modo, en el año 312 C.V., Seif-Al-Din
       IV fundó Ôsman y los pasos de frontera, asentamientos que prosperaron a su vez y acabaron convirtiéndose en
       importantes enclaves visirtaníes.
+  - book: g5
+    page: 12
+    text: 'Se funda Ôsman y con ello se reafirma el compromiso de independencia de la nación favorecida. Las rutas comerciales
+      se hacen más seguras y los asentamientos fronterizos prosperan: tiempos de estabilidad y concordia.'
+  note: G5 pone la fundación en el tramo «1-100 años D. H.», hacia el 211-310 C.V. con la conversión deducida (1 D.H. =
+    211 C.V.); el Gazetteer da el 312 C.V. La diferencia es de pocos años.
 - id: fundacion-de-ur-gumla
   titles:
   - Fundación de Ûr-Gumla
@@ -1234,6 +1523,12 @@
   - book: gazetteer
     page: 11
     text: Seif-Al-Din IV funda Ûr-Gumla y los pasos de frontera.
+  - book: g5
+    page: 12
+    text: El reinado de Bashir III llega a su fin con su abdicación en favor de su sobrino predilecto. A este califa debemos
+      la construcción de Ûr-gumla
+  note: 'Las fuentes no coinciden en el califa: el Gazetteer atribuye Ûr-Gumla a Seif-Al-Din IV y G5, a Bashir III, cuyo
+    reinado acaba en el tramo 100-200 D.H. (hacia 310-410 C.V. con la conversión deducida). Las fechas sí encajan.'
 - id: descubrimiento-del-valle-sagrado
   titles:
   - Descubrimiento del Valle Sagrado
@@ -1328,6 +1623,21 @@
       año 420 C.V., donde las tribus de centauros aunaron esfuerzos y cargaron contra las tropas del Ejército del
       Oeste de Reino Bosque (que previamente se había anexionado parte de las praderas) hasta obligar a las huestes
       invasoras a retirarse hasta las Frondas de los Medianos, en la ribera oriental del río Oxus.'
+- id: visirtan-vence-la-ultima-invasion-de-nirmala
+  titles:
+  - Visirtán vence la última invasión de Nirmala; los jinetes de abadil derriban un vimana del rajá
+  date:
+    cv: [410, 537]
+    approx: true
+  sources:
+  - book: g5
+    page: 12
+    text: Se consigue la victoria en la última invasión de la decrépita monarquía de Nirmala, con una batalla final en la
+      que una escuadra de jinetes de abadil derriba a uno de los vimanas del rajá.
+  note: G5 lo pone en el tramo «200-327 años D. H.», que llega hasta su presente. G5 fecha en años de la Hégira (A. H.,
+    antes; D. H., después), que empieza con la dinastía de los califas y la capitalidad de Urusal-din (p. 11). El Gazetteer
+    pone el nombramiento de Seif-Al-Din como califa y la fundación de Urusal-din en el 211 C.V., así que se toma 1 D.H.
+    = 211 C.V. La conversión es deducida.
 - id: ataque-de-3-gusanos-purpura-a-xorandor
   titles:
   - Ataque de 3 gusanos púrpura a Xorandor
@@ -1344,6 +1654,41 @@
       Durante su invasión, los gusanos destruyen la zona noreste de la ciudad, dañando varias estalagmitas y destruyendo
       la mayor parte de las estructuras de las casas Yande y Gorth’muldar. Debido a la debilidad producida por este
       hecho, ambas casas serán aniquiladas por otras en el plazo de un mes.
+  - book: xr2
+    page: 42
+    text: La casa Sarn (6.ª) y la casa Xorgath (7.ª) son aliados de la casa La´Ron desde el año 483 AV, en el que las casas
+      Yande y Gorth´Muldar fueron afectadas por el ataque de tres gusanos púrpura a la ciudad. Dichas casas, situadas en
+      los puestos 5.º y 6.º en aquel entonces, fueron destruidas poco después por una alianza de las casas La´Ron, Sarn
+      y Xorgath, que aprovecharon el ataque de los gusanos para ascender al Consejo de la Araña.
+- id: nedia-pacta-con-dregol-casa-syldi
+  titles:
+  - La mercader Nedia, dada por muerta, pacta su venganza con Dregol
+  - Fundación de la casa Syldi
+  date:
+    cv: 431
+    av: 502
+  sources:
+  - book: xr2
+    page: 55
+    text: En el año 502 AV, en la época que va entre el ataque de los gusanos púrpura del año 483 AV y la maldición de Il-Xari
+      en 540 AV, una joven y hermosa mercader de la ciudad, Nedia, fue perseguida, forzada y acuchillada por varios nobles
+      de las casas menores de las casas Cusguen, Gress y Kestral.
+  - book: xr2
+    page: 55
+    text: La casa Syldi es la más joven de todas las casas mayores. Fue fundada por la matrona Nedia hace setenta años,
+      apenas un cuarto de generación para un xorandyr
+  note: La fundación de la casa sigue al pacto. Los «setenta años» encajan con la época actual de XR2, «570+ AV» (p. 10).
+- id: maldicion-de-il-xari
+  titles:
+  - Maldición de Il-Xari
+  date:
+    cv: 469
+    av: 540
+  sources:
+  - book: xr2
+    page: 55
+    text: en la época que va entre el ataque de los gusanos púrpura del año 483 AV y la maldición de Il-Xari en 540 AV
+  note: XR2 solo la nombra de pasada, sin contar en qué consiste.
 - id: guerra-de-dormunder
   titles:
   - Elfos de Esmeril y clanes glasones se disputan Dormunder
@@ -1361,6 +1706,24 @@
       se fundó oficialmente la nación de Dormunder. Tras la guerra, se reconstruyó la ciudad de Caradoc, capital
       de la nueva nación.
   note: Sin año. Ha de ser posterior a 393 C.V. porque interviene la República de Salmanasar.
+- id: ritual-de-kharantis-gudru-sobre-idhola
+  titles:
+  - Los adoradores de Kharantis-Gudrü consuman su ritual sobre la niña Idhola Vallebrumoso
+  - Lenna Vallebrumoso y Raeghar, futuro duque de Robleda, acaban con el culto
+  period: 400-500 C.V.
+  sources:
+  - book: b30
+    page: 2
+    text: Hace más de cien años, en las profundidades de las Quebradas de la Ciénaga, los adoradores del perverso Kharantis-Gudrü,
+      un espíritu maligno adorado tiempo atrás, llevaron a cabo un perverso ritual con la intención de proveer a su funesto
+      patrón de un cuerpo mortal.
+  - book: b30
+    page: 2
+    text: Lenna Vallebrumoso, madre de Idhola y conocida arquera, Raeghar (el futuro duque de Robleda) y algunos compañeros
+      de aventuras lograron acabar con casi todos los sectarios y rescatar a Idhola; sin embargo, no consiguieron evitar
+      que el ritual llegase a su fin.
+  note: Posición estimada. Es «hace más de cien años» desde el presente de la aventura, que es posterior a la Guerra de
+    los Tres Ejércitos (527 C.V.), en la que muere el mago Zaheer, protector de Idhola.
 - id: dos-kobolds-bajo-una-capa-son-maese-tiniebla
   titles:
   - Dos kobolds bajo una capa ejercen de maese tiniebla, líder de la fe de Penumbra
@@ -1394,6 +1757,9 @@
     page: 77
     text: Nirmala participó como aliado de los pueblos del este en la Batalla del Sagrario o de los Tres Ejércitos
       del año 527 C.V. que acabó con las incursiones ungolitas en oriente.
+  - book: b30
+    page: 2
+    text: Zaheer murió en combate durante la Guerra de los Tres Ejércitos e Idhola se quedó sola.
 - id: prosperidad-de-reino-bosque-esmeril-y-visirtan
   titles:
   - Prosperidad de Reino Bosque, Esmeril y Visirtán
