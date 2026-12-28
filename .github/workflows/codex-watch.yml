@@ -1,6 +1,7 @@
 name: Vigilar el Codex
 # Cada día comprueba si hay publicaciones nuevas en el Codex de la Marca (diacritica/codexlmde)
-# y abre una issue con ellas. El listado conocido vive en data/codex-posts.txt.
+# y abre una issue con ellas. El listado conocido vive en data/codex-posts.txt; como master solo
+# admite cambios por PR, el listado actualizado va en una PR desde la rama codex-watch.
 on:
   schedule:
     - cron: '17 7 * * *'
@@ -9,6 +10,7 @@ on:
 permissions:
   contents: write
   issues: write
+  pull-requests: write
 
 concurrency:
   group: codex-watch
@@ -19,6 +21,17 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+      - name: Partir de la PR pendiente, si la hay
+        # Si una PR anterior del listado sigue abierta, se compara contra ella para no repetir la issue.
+        run: |
+          if [ "$(gh pr view codex-watch --json state -q .state 2>/dev/null)" = OPEN ]; then
+            git fetch origin codex-watch
+            git checkout -B codex-watch FETCH_HEAD
+          else
+            git checkout -B codex-watch
+          fi
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Buscar publicaciones nuevas
         id: check
         run: |
@@ -36,10 +49,19 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Guardar el listado
         # Se guarda tras abrir la issue: si esta falla, mañana se vuelve a avisar.
-        # Los push con GITHUB_TOKEN no disparan otros workflows, así que no hay redespliegue.
+        # master solo admite PRs: se sube a la rama codex-watch y se abre (o actualiza) su PR.
+        # Lo que se hace con GITHUB_TOKEN no dispara otros workflows, así que la PR no pasa el build.
         run: |
           git diff --quiet data/codex-posts.txt && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
           git commit -m "Codex: actualizar listado de publicaciones" data/codex-posts.txt
-          git push
+          git push --force origin codex-watch
+          if [ "$(gh pr view codex-watch --json state -q .state 2>/dev/null)" != OPEN ]; then
+            gh pr create --head codex-watch --base master --label codex \
+              --title "Codex: actualizar listado de publicaciones" \
+              --body "Listado de publicaciones conocidas del Codex, actualizado por el vigilante. Ver las issues con la etiqueta \`codex\`." \
+              --assignee "$GITHUB_REPOSITORY_OWNER"
+          fi
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
