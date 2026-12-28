@@ -33,6 +33,12 @@ b27-los-hijos-del-viento.md
 b28-el-callejon-inconstante.md
 b29-el-refugio-desmoronado.md
 b3-el-orbe-de-amonhotep.md
+b30-la-balconada-de-idhola.md
+b31-rituales-oscuros.md
+b32-la-ciudad-olvidada.md
+b33-el-tesoro-del-capitan-flint.md
+b34-la-mazmorra-de-cimarruina.md
+b35-un-apacible-descanso-en-el-paso-del-vigilante.md
 b5-incursion-a-la-tierra-del-dios-azul.md
 b6-tiempo-fuera-del-tiempo.md
 b7-presentes-sangrientos.md
@@ -47,6 +53,8 @@ compilacion-de-tablas.md
 corona-de-sal.md
 cronicas-marca.md
 ct1-la-lagrima-de-zurah.md
+ct2-el-sello-del-profeta.md
+d1-dioses-y-clerigos.md
 el-bosque-negro.md
 el-despertar-1-el-tesoro-de-los-faraones.md
 el-despertar-2-el-templo-del-desierto.md
@@ -75,6 +83,8 @@ el_pantano_de_los_suspiros.md
 el_presidio_de_Ibn_firnas.md
 el_secreto_von_dragonov.md
 fichas_pj.md
+g4-el-pais-de-los-elfos-de-la-bruma.md
+g5-visirtan.md
 gazetteer.md
 h1-la-aldea-asolada-por-la-muerte.md
 h2-el-ultimo-caballero-de-la-orden-escarlata.md
@@ -147,4 +157,5 @@ x2-el-arca-de-los-mil-inviernos.md
 x3-la-taiga-maldita.md
 x4-tiempos-oscuros-en-dormunder.md
 xr1-la-ciudad-de-xorandor.md
+xr2-xorandor-las-casas.md
 y-la-navidad.md
