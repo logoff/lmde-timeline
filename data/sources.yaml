@@ -15,9 +15,45 @@
   codex: https://codexdelamarca.com/posts/xr1-la-ciudad-de-xorandor/
   file: xr1-la-ciudad-de-xorandor.pdf
   pdfPageOffset: 1
-# D1 no está en el Codex (libro comercial de 2025): sin codex ni file, citas breves.
 - id: d1
   title: D1 Dioses y clérigos
   short: Dioses y clérigos
-  line: Clásicos de la Marca
+  line: Línea D
+  codex: https://codexdelamarca.com/posts/d1-dioses-y-clerigos/
+  file: d1-dioses-y-clerigos.pdf
+  pdfPageOffset: 2
+- id: g4
+  title: G4 El país de los elfos de la bruma
+  short: Elfos de la bruma
+  line: Línea G
+  codex: https://codexdelamarca.com/posts/g4-el-pais-de-los-elfos-de-la-bruma/
+  file: g4-el-pais-de-los-elfos-de-la-bruma.pdf
+  pdfPageOffset: 2
+- id: g5
+  title: G5 Visirtán, tierra de magia y arena
+  short: Visirtán
+  line: Línea G
+  codex: https://codexdelamarca.com/posts/g5-visirtan/
+  file: g5-visirtan.pdf
+  pdfPageOffset: 1
+- id: xr2
+  title: "XR2 Xorandor: las casas"
+  short: Las casas
+  line: Línea XR
+  codex: https://codexdelamarca.com/posts/xr2-xorandor-las-casas/
+  file: xr2-xorandor-las-casas.pdf
+  pdfPageOffset: 1
+- id: ct2
+  title: CT2 El sello del profeta
+  short: El sello del profeta
+  line: Línea CT
+  codex: https://codexdelamarca.com/posts/ct2-el-sello-del-profeta/
+  file: ct2-el-sello-del-profeta.rar
+  pdfPageOffset: 2
+- id: b30
+  title: B30 La balconada de Idhola
+  short: La balconada de Idhola
+  line: Línea B
+  codex: https://codexdelamarca.com/posts/b30-la-balconada-de-idhola/
+  file: b30-la-balconada-de-idhola.pdf
   pdfPageOffset: 2

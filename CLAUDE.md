@@ -36,8 +36,12 @@ Docker build recipe runs as `--user $(id -u):$(id -g)` so `dist/` doesn't end up
 - `sources[].page` is the **printed** page. `data/sources.yaml` `pdfPageOffset` converts it to the PDF page
   (the `sources/text/` file names). Citations link to the book's Codex page, `codex` in `sources.yaml`: the raw PDF
   URLs on media.githubusercontent.com download the file instead of opening it. Check the offset for each new book against a page footer.
-  Books that are not in the Codex (D1 *Dioses y clérigos*, a commercial 2025 book) have no `codex` or `file`:
-  they are cited without a link, and their passages are kept short.
+  A book that is not in the Codex gets no `codex` or `file`: it is cited without a link, and its passages are kept
+  short (D1 *Dioses y clérigos* was like this until it was published in the Codex in December 2026).
+- `scripts/fetch-sources.sh` names the text folders after the PDF inside the download (for RARs, e.g. `El Sello del
+  Profeta`), not after the book id. `scan-dates.py` takes those folder names; renaming them to the id is handy.
+- G5 dates by the Hijri calendar (A. H./D. H.). The timeline converts it with 1 D.H. = 211 C.V., the Gazetteer's
+  year for Seif-Al-Din's election as caliph, and says so in each note.
 - Use `note` for anything the books don't state outright: a deduced year, an estimated position or sources that
   disagree. Don't drop a conflicting source; keep both passages and explain the difference in the note.
 - In flow-style YAML lists (`[a, b]`), a comma inside a title splits it into two titles. Use block lists for titles.
@@ -56,8 +60,8 @@ posts are in `data/codex-posts.txt`, one file name per line; some names contain 
 an issue labelled `codex`, and the list is committed only after the issue exists, so a failure means a repeat
 warning, never a lost one. `master` only takes PRs (ruleset), so the list goes to the `codex-watch` branch and a PR
 from it; while that PR is open the watcher compares against that branch, so it doesn't repeat the issue. This needs
-"Allow GitHub Actions to create and approve pull requests" turned on in the repo settings. Post files use CRLF and a BOM. The Codex URL is the file name lowercased with spaces
-turned into hyphens, percent-encoded. `--init` rewrites the list without reporting anything.
+"Allow GitHub Actions to create and approve pull requests" turned on in the repo settings. Post files use CRLF and a
+BOM. The Codex URL is the file name lowercased with spaces turned into hyphens, percent-encoded. `--init` rewrites the list without reporting anything.
 
 ## Deployment
 
